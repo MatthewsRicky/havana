@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import { ArrowUpRight, ArrowUp } from "lucide-react";
 import { siteConfig } from "@/data/site";
 
@@ -9,9 +10,12 @@ export default function Footer() {
         <div className="grid gap-14 border-b border-white/15 pb-16 md:grid-cols-2 lg:grid-cols-[1.4fr_0.7fr_0.7fr_1fr]">
           <div>
             <Link href="/" className="inline-block">
-              <span className="font-display text-6xl font-semibold tracking-wider">
-                HAVANA
-              </span>
+              <Image
+                src="/images/havana/logo-havana.png"
+                alt="Havana Logo"
+                width={130}
+                height={40}
+              />
             </Link>
 
             <p className="mt-4 max-w-xs text-sm leading-7 text-white/50">

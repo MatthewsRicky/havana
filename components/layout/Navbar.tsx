@@ -2,6 +2,7 @@
 
 import { useEffect, useState } from "react";
 import Link from "next/link";
+import Image from "next/image";
 import { AnimatePresence, motion } from "framer-motion";
 import { ArrowUpRight, ChevronDown, Menu, X } from "lucide-react";
 import { siteConfig } from "@/data/site";
@@ -49,14 +50,18 @@ export default function Navbar() {
           <Link
             href="/"
             onClick={closeMenu}
-            className={`relative z-50 flex flex-col leading-none transition-colors ${
+            className={`relative z-50 flex flex-col leading-none items-center transition-colors ${
               scrolled ? "text-havana-espresso" : "text-white"
             }`}
           >
-            <span className="font-display text-[2.4rem] font-semibold tracking-[0.04em]">
-              HAVANA
-            </span>
-            <span className="mt-1 text-[8px] font-medium uppercase tracking-[0.34em]">
+            <Image
+              src="/images/havana/logo-havana.png"
+              alt="Havana Logo"
+              width={110}
+              height={40}
+            />
+            
+            <span className="mt-2 text-[8px] font-medium uppercase tracking-[0.34em]">
               Dining · Drinks · Experiences
             </span>
           </Link>
