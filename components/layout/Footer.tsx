@@ -72,7 +72,7 @@ export default function Footer() {
         </div>
 
         <div className="flex flex-col justify-between gap-5 pt-8 text-[10px] uppercase tracking-[0.12em] text-white/40 sm:flex-row sm:items-center">
-          <p>© {new Date().getFullYear()} Havana. All rights reserved.</p>
+          <p>© 2026 Havana. All rights reserved..</p>
 
           <p>Dining · Drinks · Experiences</p>
 

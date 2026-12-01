@@ -29,12 +29,12 @@ export const siteConfig = {
 };
 
 export const images = {
-  hero: "/images/havana/havana-1.jpg",
-  about: "/images/havana/havana-2.jpg",
-  dining: "/images/havana/havana-3.jpg",
-  cocktails: "/images/havana/havana-4.jpg",
-  entertainment: "/images/havana/havana-5.jpg",
-  menu: "/images/havana/havana-6.jpg",
+  hero: "/images/havana/havana-7.jpg",
+  about: "/images/havana/havana-5.jpg",
+  dining: "/images/havana/havana-4.jpg",
+  cocktails: "/images/havana/havana-11.jpg",
+  entertainment: "/images/havana/havana-8.jpg",
+  menu: "/images/havana/havana-5.jpg",
   gallery: [
     "/images/havana/havana-7.jpg",
     "/images/havana/havana-8.jpg",
